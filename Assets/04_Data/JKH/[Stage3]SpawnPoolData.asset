@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab667def17e023f45a086c29b8e5bdfd, type: 3}
+  m_Name: '[Stage3]SpawnPoolData'
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterSpawnPoolData
+  monsterGroups:
+  - monsterPool:
+    - monsterPrefab: {fileID: 7798035614448766050, guid: ba73338b2a84c5341ba583667e0b9323, type: 3}
+      cost: 3
+    - monsterPrefab: {fileID: 1009333550903299407, guid: acc70341f21e42c498e74bbc6e83c05d, type: 3}
+      cost: 3
+    - monsterPrefab: {fileID: 5269559075356108022, guid: 95c9954ffd565d94e9cff2577ac35855, type: 3}
+      cost: 1
+    - monsterPrefab: {fileID: 5269559075356108022, guid: d5138f02d115b564198b7a2fe3a5bc7b, type: 3}
+      cost: 2
+    - monsterPrefab: {fileID: 7640923306844491850, guid: 3d81cdd12a86b374b8c67239a915c21a, type: 3}
+      cost: 2
+    - monsterPrefab: {fileID: 8740487720325957681, guid: 92344497cf8dbae4c966e0564988bffa, type: 3}
+      cost: 1
+  - monsterPool:
+    - monsterPrefab: {fileID: 1009333550903299407, guid: acc70341f21e42c498e74bbc6e83c05d, type: 3}
+      cost: 1
+  - monsterPool:
+    - monsterPrefab: {fileID: 1374596326705478540, guid: 1988bdb0721f65c439aa399b0b56f117, type: 3}
+      cost: 2
+  - monsterPool:
+    - monsterPrefab: {fileID: 7798035614448766050, guid: ba73338b2a84c5341ba583667e0b9323, type: 3}
+      cost: 1
+  - monsterPool:
+    - monsterPrefab: {fileID: 5009144786578305793, guid: 083c4961d92e85848b1c5bfcff503838, type: 3}
+      cost: 8

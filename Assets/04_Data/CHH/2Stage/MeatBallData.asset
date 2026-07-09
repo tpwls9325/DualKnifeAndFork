@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40e3ad8ab71c37740af20e8258ed0c40, type: 3}
+  m_Name: MeatBallData
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterData
+  _name: "\uC644\uC790"
+  _type: 0
+  _state: 0
+  _hp: 80
+  _maxHp: 80
+  _moveSpeed: 3
+  _isFlying: 1
+  _flyingHeightRange: 3
+  _targetLayer:
+    serializedVersion: 2
+    m_Bits: 64
+  _idleTime: 2
+  _patrolRange: 10
+  _patrolTime: 2
+  _chaseSpeed: 5
+  _chaseRange: 8
+  _chaseTime: 3
+  _attackDamage: 20
+  _attackRange: 6
+  _attackRadius: 1
+  _attackInterval: 3
+  _parryingAttackChance: 0
+  _normalAttack:
+  - {fileID: 11400000, guid: 591f2fa836ada6a4fa0710c1a9921356, type: 2}
+  _parryableAttack: []
+  _phase2Threshold: 0.5
+  _phase2TransitionPattern: {fileID: 0}
+  _phase2SpeedMultiplier: 1
+  _knockbackForce: 5
+  _knockbackDuration: 0.2
+  _blinkTime: 1
+  _isParriable: 0
+  _groggyTime: 3
+  _groggyGauge: 3
+  _maxGroggyGauge: 3
+  _dropGold: 10
+  _isDead: 0

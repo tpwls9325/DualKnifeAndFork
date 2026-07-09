@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2c4d0aec9ef85d43be9cb20e6e04715, type: 3}
+  m_Name: 01_QHp30
+  m_EditorClassIdentifier: Assembly-CSharp::QuestData
+  _questName: Hp 30
+  _description: 'Hp 30
+
+    Rewards : 150G'
+  _conditionType: 0
+  _targetValue: 0
+  _timeLimit: 0
+  _killCount: 0
+  _setHp: 30
+  _bonusAttackPower: 0
+  _bonusMoveSpeed: 0
+  _bonusHp: 0
+  _rewardGold: 150

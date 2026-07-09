@@ -1,0 +1,186 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1879320058924948254
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8578902132669172072}
+  - component: {fileID: 8025178577418264349}
+  m_Layer: 0
+  m_Name: WaveTerrainGimmickController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8578902132669172072
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1879320058924948254}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 9129833347355118342}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8025178577418264349
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1879320058924948254}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 543d93d7734236b4c86fc61b9b664080, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WaveTerrainGimmickController
+  terrainPatternKeepWaveCount: 3
+  avoidSamePattern: 1
+  preShakeDuration: 1
+  preShakeAmount: 0.1
+  stageSpawnPoolData: {fileID: 11400000, guid: 0a7f4c44993f577418e3c3df9d4ec394, type: 2}
+  stageSpawnPoints:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  patterns:
+  - terrainChangeData: {fileID: 11400000, guid: 27e2ecf7e930bc04eb658b17180e6f4e, type: 2}
+    actions:
+    - targetObject: {fileID: 0}
+      moveDestination: {fileID: 0}
+      isCaptured: 0
+      originalPosition: {x: 0, y: 0, z: 0}
+      originalActiveState: 0
+    - targetObject: {fileID: 0}
+      moveDestination: {fileID: 0}
+      isCaptured: 0
+      originalPosition: {x: 0, y: 0, z: 0}
+      originalActiveState: 0
+    - targetObject: {fileID: 0}
+      moveDestination: {fileID: 0}
+      isCaptured: 0
+      originalPosition: {x: 0, y: 0, z: 0}
+      originalActiveState: 0
+    - targetObject: {fileID: 0}
+      moveDestination: {fileID: 0}
+      isCaptured: 0
+      originalPosition: {x: 0, y: 0, z: 0}
+      originalActiveState: 0
+    - targetObject: {fileID: 0}
+      moveDestination: {fileID: 0}
+      isCaptured: 0
+      originalPosition: {x: 0, y: 0, z: 0}
+      originalActiveState: 0
+    - targetObject: {fileID: 0}
+      moveDestination: {fileID: 0}
+      isCaptured: 0
+      originalPosition: {x: 0, y: 0, z: 0}
+      originalActiveState: 0
+    spawnPointGroupIndices: 0100000003000000010000000200000002000000
+  - terrainChangeData: {fileID: 11400000, guid: 84d4cfbc3c4d8b641aeec60e6a0af1b8, type: 2}
+    actions:
+    - targetObject: {fileID: 0}
+      moveDestination: {fileID: 0}
+      isCaptured: 0
+      originalPosition: {x: 0, y: 0, z: 0}
+      originalActiveState: 0
+    - targetObject: {fileID: 0}
+      moveDestination: {fileID: 0}
+      isCaptured: 0
+      originalPosition: {x: 0, y: 0, z: 0}
+      originalActiveState: 0
+    - targetObject: {fileID: 0}
+      moveDestination: {fileID: 0}
+      isCaptured: 0
+      originalPosition: {x: 0, y: 0, z: 0}
+      originalActiveState: 0
+    - targetObject: {fileID: 0}
+      moveDestination: {fileID: 0}
+      isCaptured: 0
+      originalPosition: {x: 0, y: 0, z: 0}
+      originalActiveState: 0
+    - targetObject: {fileID: 0}
+      moveDestination: {fileID: 0}
+      isCaptured: 0
+      originalPosition: {x: 0, y: 0, z: 0}
+      originalActiveState: 0
+    - targetObject: {fileID: 0}
+      moveDestination: {fileID: 0}
+      isCaptured: 0
+      originalPosition: {x: 0, y: 0, z: 0}
+      originalActiveState: 0
+    - targetObject: {fileID: 0}
+      moveDestination: {fileID: 0}
+      isCaptured: 0
+      originalPosition: {x: 0, y: 0, z: 0}
+      originalActiveState: 0
+    - targetObject: {fileID: 0}
+      moveDestination: {fileID: 0}
+      isCaptured: 0
+      originalPosition: {x: 0, y: 0, z: 0}
+      originalActiveState: 0
+    spawnPointGroupIndices: 0000000000000000000000000200000002000000
+--- !u!1 &2146136458959471459
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9129833347355118342}
+  - component: {fileID: 7949551786397007305}
+  m_Layer: 0
+  m_Name: WaveSpawnManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &9129833347355118342
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2146136458959471459}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8578902132669172072}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7949551786397007305
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2146136458959471459}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40226a502ef62d5408b1cdc3b4923bc3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WaveSpawnManager
+  mobSpawnPointsRoot: {fileID: 0}
+  totalWaveCount: 9
+  waveCost: 3
+  startCount: 3
+  spawnInterval: 0
+  stageClearPortal: {fileID: 0}
+  terrainGimmickController: {fileID: 8025178577418264349}

@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7034629509071169795
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1257312981531939212}
+  - component: {fileID: 2504420959633697330}
+  m_Layer: 0
+  m_Name: QuestDatabase
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1257312981531939212
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7034629509071169795}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -112.55505, y: 10.88262, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2504420959633697330
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7034629509071169795}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe83c076d0d163b458c55d108e9b97e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::QuestDatabase
+  _allQuests:
+  - {fileID: 11400000, guid: e8b9dc464dfeb2d4e8218bc78b7db690, type: 2}
+  - {fileID: 11400000, guid: ebb4e43c7129fbe4bb0c6e6ecf685129, type: 2}
+  - {fileID: 11400000, guid: 25b8ccc6be46d82469da9ac724531074, type: 2}
+  - {fileID: 11400000, guid: 5e134eb3cfb6c064b84975ba567fd3de, type: 2}
+  - {fileID: 11400000, guid: c877c596297738740bf03c6220678075, type: 2}
+  - {fileID: 11400000, guid: b8b8fc3aa9b6d3e4d9bc56904f95ed51, type: 2}
+  - {fileID: 11400000, guid: e3fcae970df7ff049acf56a599d18440, type: 2}
+  - {fileID: 11400000, guid: b33192404e8fc62478279ce5025c5ad3, type: 2}
+  - {fileID: 11400000, guid: dfc17a25174de4949abb3db2270ee439, type: 2}
+  - {fileID: 11400000, guid: b261cc496a5b05b40821eb78d0c3aa43, type: 2}

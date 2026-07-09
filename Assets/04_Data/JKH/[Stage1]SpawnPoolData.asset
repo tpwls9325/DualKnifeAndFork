@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab667def17e023f45a086c29b8e5bdfd, type: 3}
+  m_Name: '[Stage1]SpawnPoolData'
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterSpawnPoolData
+  monsterGroups:
+  - monsterPool:
+    - monsterPrefab: {fileID: 5269559075356108022, guid: 95c9954ffd565d94e9cff2577ac35855, type: 3}
+      cost: 1
+  - monsterPool:
+    - monsterPrefab: {fileID: 8740487720325957681, guid: 92344497cf8dbae4c966e0564988bffa, type: 3}
+      cost: 1
+  - monsterPool:
+    - monsterPrefab: {fileID: 3058669142693140613, guid: 7cd6871b38edd89478263019a748e310, type: 3}
+      cost: 1
+  - monsterPool:
+    - monsterPrefab: {fileID: 5269559075356108022, guid: 95c9954ffd565d94e9cff2577ac35855, type: 3}
+      cost: 1
+    - monsterPrefab: {fileID: 8740487720325957681, guid: 92344497cf8dbae4c966e0564988bffa, type: 3}
+      cost: 1

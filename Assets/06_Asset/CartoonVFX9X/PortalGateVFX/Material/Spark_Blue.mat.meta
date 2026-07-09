@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 60c68080124600740aca900e2c8eb58d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 263159
+  packageName: Portal Gate VFX - URP
+  packageVersion: 1.0
+  assetPath: Assets/CartoonVFX9X/PortalGateVFX/Material/Spark_Blue.mat
+  uploadId: 607252

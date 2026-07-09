@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba396c2989605b6409a3a420aeb50cdf, type: 3}
+  m_Name: ChopStickDualAttack1
+  m_EditorClassIdentifier: Assembly-CSharp::ChopStickDualAttack1
+  _bulletPrefab: {fileID: 1631063874391145759, guid: 3eb8fe846e253bd4f9febd745be00364, type: 3}
+  _bulletSpeed: 13
+  _WindupTime: 1
+  _flipDuration: 0.3
+  _bulletRotationOffset: {x: 20, y: 0, z: -90}
+  _soundVolume: 1

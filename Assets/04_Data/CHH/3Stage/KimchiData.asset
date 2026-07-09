@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40e3ad8ab71c37740af20e8258ed0c40, type: 3}
+  m_Name: KimchiData
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterData
+  _name: "\uAE40\uCE58"
+  _type: 0
+  _state: 0
+  _hp: 210
+  _maxHp: 210
+  _moveSpeed: 5
+  _isFlying: 0
+  _flyingHeightRange: 3
+  _targetLayer:
+    serializedVersion: 2
+    m_Bits: 64
+  _idleTime: 2
+  _patrolRange: 10
+  _patrolTime: 2
+  _chaseSpeed: 6
+  _chaseRange: 8
+  _chaseTime: 3
+  _attackDamage: 30
+  _attackRange: 6
+  _attackRadius: 1
+  _attackInterval: 3
+  _parryingAttackChance: 0
+  _normalAttack:
+  - {fileID: 11400000, guid: eb08d624163199c42a9840c48363b85b, type: 2}
+  _parryableAttack: []
+  _phase2Threshold: 0.5
+  _phase2TransitionPattern: {fileID: 0}
+  _phase2SpeedMultiplier: 1
+  _knockbackForce: 5
+  _knockbackDuration: 0.2
+  _blinkTime: 1
+  _isParriable: 0
+  _groggyTime: 3
+  _groggyGauge: 3
+  _maxGroggyGauge: 3
+  _dropGold: 10
+  _isDead: 0

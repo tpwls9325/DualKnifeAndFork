@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b9ee75766eb38a24f93d97c7d7bc060e, type: 3}
+  m_Name: KimchiAttack1
+  m_EditorClassIdentifier: Assembly-CSharp::KimchiAttack1
+  _attackStateName: Kimchi_Attack1
+  _maxWindupTimeout: 3
+  _kimchiArea: {fileID: 6111486948785554852, guid: 35e414d5903298b45861f4f92897138a, type: 3}

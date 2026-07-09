@@ -1,0 +1,116 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2058436183132505978
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9087348478041349991}
+  - component: {fileID: 3104369033665309311}
+  m_Layer: 0
+  m_Name: EffectPoolManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &9087348478041349991
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2058436183132505978}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3104369033665309311
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2058436183132505978}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 215d04e26d272d043b9cb41a50b38493, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EffectPoolManager
+  pools:
+  - tag: Swap
+    prefab: {fileID: 7730581629501221528, guid: a485e35bf3c2a184483415a945f48fc6, type: 3}
+    size: 3
+  - tag: Parry
+    prefab: {fileID: 434129206963903039, guid: 4199893c085ec334896195e4ada22018, type: 3}
+    size: 3
+  - tag: PlayerAttack
+    prefab: {fileID: 217993222680584950, guid: eb8b4c543e062b74bac960e906402a2c, type: 3}
+    size: 5
+  - tag: DashGhost
+    prefab: {fileID: 215787848659794964, guid: 190843395986c994cb553402cdfa30a4, type: 3}
+    size: 30
+  - tag: MonsterParring
+    prefab: {fileID: 7730581629501221528, guid: d1b23e73b990b9842992f50e2cc58d66, type: 3}
+    size: 5
+  - tag: MonsterGroggy
+    prefab: {fileID: 5663927605720312730, guid: 14c2ceee10b054f4682065db3413f7f9, type: 3}
+    size: 5
+  - tag: MonsterDead
+    prefab: {fileID: 5512152689894143079, guid: fe729ce51a2e4ba438bbfd36a1e09913, type: 3}
+    size: 5
+  - tag: PlayerJump
+    prefab: {fileID: 5777978306158228037, guid: 657c450a9ac29cf4482466bdaaee3c19, type: 3}
+    size: 3
+  - tag: PlayerDash
+    prefab: {fileID: 2811914559511227211, guid: 0dfca97da5a383747a5326a820dd61b3, type: 3}
+    size: 3
+  - tag: ForkUpgradeAttack
+    prefab: {fileID: 1268181489177394621, guid: f66c6d65374a89a4eac55abfa4e4f916, type: 3}
+    size: 3
+  - tag: KnifeSlash1
+    prefab: {fileID: 5503505460791601945, guid: 2bf7104b9ad92c9499720ee63fd55951, type: 3}
+    size: 5
+  - tag: KnifeSlash2
+    prefab: {fileID: 5503505460791601945, guid: 2bf7104b9ad92c9499720ee63fd55951, type: 3}
+    size: 5
+  - tag: KnifeSlash3
+    prefab: {fileID: 5503505460791601945, guid: 892a1bdc2837d24418340727d9c17cdb, type: 3}
+    size: 5
+  - tag: ForkAttack1
+    prefab: {fileID: 6476809084069445620, guid: dfe68f2b39b1a3b40bff5ec0e02314f1, type: 3}
+    size: 5
+  - tag: ForkAttack2
+    prefab: {fileID: 5503505460791601945, guid: edf3320d21834ca47bd05c9d5a4c916b, type: 3}
+    size: 5
+  - tag: ForkAttack3
+    prefab: {fileID: 6476809084069445620, guid: 46017e7d770bdf541863877056b7b879, type: 3}
+    size: 5
+  - tag: ForkAttackDown
+    prefab: {fileID: 6476809084069445620, guid: a6e52601c30e10f49928865083689be2, type: 3}
+    size: 5
+  - tag: KnifeDownAttack
+    prefab: {fileID: 5963189041597217691, guid: 19f427cb33015444e84ee3f8506aef31, type: 3}
+    size: 5
+  - tag: KnifeUpAttack
+    prefab: {fileID: 6228697105426995423, guid: 468c5b53f4348ba4a95a954907682384, type: 3}
+    size: 5
+  - tag: KnifeSkill
+    prefab: {fileID: 61202855155196287, guid: bc5e43405dc6e9b4d9766423872f296e, type: 3}
+    size: 3
+  - tag: ForkSkillThrust
+    prefab: {fileID: 6476809084069445620, guid: dfe68f2b39b1a3b40bff5ec0e02314f1, type: 3}
+    size: 3
+  - tag: ForkSkillSpin
+    prefab: {fileID: 7499767705121079205, guid: 6174818561be52f4abce6b0d0256d158, type: 3}
+    size: 3
+  - tag: KnifeSlash3Upgrade
+    prefab: {fileID: 4434096807664251041, guid: e086a5a96833bb34983a8c9b3d81d7d6, type: 3}
+    size: 3
